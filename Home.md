@@ -1,14 +1,13 @@
 ## Data Mining Flow Documentation 
 
-1. [Application Purpose](https://github.com/MatteoDJon/DataMiningProject/wiki/1.1-Application-Purpose)
-2. [Dataset](https://github.com/MatteoDJon/DataMiningProject/wiki/1.2-Dataset)
-3. [Signal Preprocessing](https://github.com/MatteoDJon/DataMiningProject/wiki/1.3-Signal-Preprocessing) 
-4. [Data Extraction](https://github.com/MatteoDJon/DataMiningProject/wiki/1.4-Data-Extraction)
-5. [Feature Extraction](https://github.com/MatteoDJon/DataMiningProject/wiki/1.5-Feature-Extraction)
-6. [Single Vector Machine](https://github.com/MatteoDJon/DataMiningProject/wiki/1.6-Single-Vector-Machine) 
-7. [Training](https://github.com/MatteoDJon/DataMiningProject/wiki/1.7-Training)
-8. [Performance Evaluation Single Model](https://github.com/MatteoDJon/DataMiningProject/wiki/1.8-Performance-Evaluation-Single-Model)
-9. [Performance Evaluation Combining Multiple SVMs](https://github.com/MatteoDJon/DataMiningProject/wiki/1.9-Performance-Evaluation-Combining-Multiple-SVMs) 
+1. [Dataset](https://github.com/MatteoDJon/DataMiningProject/wiki/1.2-Dataset)
+2. [Signal Preprocessing](https://github.com/MatteoDJon/DataMiningProject/wiki/1.3-Signal-Preprocessing) 
+3. [Data Extraction](https://github.com/MatteoDJon/DataMiningProject/wiki/1.4-Data-Extraction)
+4. [Feature Extraction](https://github.com/MatteoDJon/DataMiningProject/wiki/1.5-Feature-Extraction)
+5. [Single Vector Machine](https://github.com/MatteoDJon/DataMiningProject/wiki/1.6-Single-Vector-Machine) 
+6. [Training](https://github.com/MatteoDJon/DataMiningProject/wiki/1.7-Training)
+7. [Performance Evaluation Single Model](https://github.com/MatteoDJon/DataMiningProject/wiki/1.8-Performance-Evaluation-Single-Model)
+8. [Performance Evaluation Combining Multiple SVMs](https://github.com/MatteoDJon/DataMiningProject/wiki/1.9-Performance-Evaluation-Combining-Multiple-SVMs) 
 
 ## Application Documentation
 
