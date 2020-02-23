@@ -3,7 +3,7 @@
 ## Application Documentation
 
 1. [Application Overview](https://github.com/MatteoDJon/DataMiningProject/wiki/2.1-Application-Overview)
-2. [Actors and Requirements]
+2. [Actors and Requirements](https://github.com/MatteoDJon/DataMiningProject/wiki/2.2-Actors-and-Requirements)
 3. [Uml Diagram of Use Cases](https://github.com/MatteoDJon/DataMiningProject/wiki/2.3-UML-Diagram-Of-Use-Cases) 
 4. Code Implementation
 5. Manual of Usage 
