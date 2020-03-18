@@ -1,6 +1,6 @@
 Cross validation is a technique used in data mining in order to estimate the accuracy of a predictive mode in practice. In a prediction problem, a model is usually given a dataset of known data on which training is run(training set) and a dataset of unknown data against which the model is tested(called the validation dataset or training set).
 The goal of cross-validation is to the test the model's ability to predict new data that was not used in estimating it.
-In our application,it has been decided to apply a k-fold cross validation: the dataset,namely the 42 patients and therefore their relative beats and later on features,has been divided randomly into 6 fold;at each round of the iteration,a single fold has been selected as the testing set and the remaining 5 fold as training set, repeting the process until each fold has been used as training set.
+In our application,it has been decided to apply a k-fold cross validation: the dataset,namely the 48 patients and therefore their relative beats and later on features,has been divided randomly into 6 fold;at each round of the iteration,a single fold has been selected as the testing set and the remaining 5 fold as training set, repeting the process until each fold has been used as training set.
 At the end of each round various performance measures are computed and all of them, belonging the selected model, will be, at the end of the k-fold cross validation, all merged together in order to have an overall estimation of the prediction's ability of the model.
 
 **Example** 
